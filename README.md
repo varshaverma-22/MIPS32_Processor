@@ -100,7 +100,7 @@ MIPS32_Pipelined_Processor/
 │   ├── processor_waveform.png
 │   ├── hazard_detection.png
 │   └── load_use_branch.png
-└── docs/ (report in Word and PDF)
+└── docs/ (report in PDF)
 ```
 
 ## Run in Vivado
