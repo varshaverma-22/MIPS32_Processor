@@ -1,0 +1,13 @@
+# Vivado generated artifacts
+.Xil/
+*.jou
+*.log
+*.wdb
+*.wcfg
+*.str
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+xsim.dir/
